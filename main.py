@@ -1,6 +1,7 @@
-import pygame
 import random
 from queue import PriorityQueue
+
+import pygame
 
 # Initialize Pygame
 pygame.init()
@@ -134,7 +135,6 @@ def main():
     screen = pygame.display.set_mode((SCREEN_WIDTH, SCREEN_HEIGHT))
     pygame.display.set_caption("MazeMaster")
 
-    clock = pygame.time.Clock()
     running = True
     maze = generate_maze(GRID_SIZE, GRID_SIZE)
     player_pos = [0, 0]
